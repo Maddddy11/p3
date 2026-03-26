@@ -1,3 +1,26 @@
+# ProTech 2026 Evaluation Portal
+
+## Overview
+
+ProTech 2026 Evaluation Portal for judging hackathon teams at SIT, Pune. Supports 30+ concurrent users, 24 pre-seeded judges, an admin dashboard with CSV upload/assignment/leaderboard, and a judge portal with scoring forms and localStorage auto-save.
+
+## Credentials
+
+- **Admin**: `protech_admin` / `Admin@ProTech2026!`
+- **Judges**: `judge01`–`judge24` / `ProTech@2026` (default — first login requires secret key to change password)
+- **Demo judges**: `judge23` (key: `DEMO-1`), `judge24` (key: `DEMO-2`)
+
+## Rubric (100 pts total)
+
+| Code | Name | Max |
+|------|------|-----|
+| R1 | Prototype Model Completeness | 40 |
+| R2 | Technical Demo & Presentation | 10 |
+| R3 | Questions/Answers | 10 |
+| R4 | Use of Modern Tool & Technology | 10 |
+| R5 | Innovativeness & Creativity | 10 |
+| R6 | Theme Relevance | 20 |
+
 # Workspace
 
 ## Overview

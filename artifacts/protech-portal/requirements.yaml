@@ -1,0 +1,13 @@
+packages:
+  "papaparse": "Robust CSV parsing for admin team uploads"
+  "@types/papaparse": "Types for papaparse"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes without conflicts"
+  "lucide-react": "Icons for the interface"
+
+images: []
+
+notes:
+  - "Using a stark minimalist monospace terminal aesthetic."
+  - "Authentication JWT stored in localStorage and intercepted globally."
+  - "Assuming customFetch uses native window.fetch under the hood, so global fetch override injects the bearer token."

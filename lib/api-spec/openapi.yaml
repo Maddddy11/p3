@@ -1,22 +1,28 @@
 openapi: 3.1.0
 info:
-  # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: ProTech 2026 Evaluation Portal API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: auth
+    description: Authentication
+  - name: teams
+    description: Team management
+  - name: evaluations
+    description: Scoring and evaluations
+  - name: admin
+    description: Admin operations
 paths:
   /healthz:
     get:
       operationId: healthCheck
       tags: [health]
       summary: Health check
-      description: Returns server health status
       responses:
         "200":
           description: Healthy
@@ -24,7 +30,216 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /auth/login:
+    post:
+      operationId: login
+      tags: [auth]
+      summary: Login with username and password
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginRequest"
+      responses:
+        "200":
+          description: Successful login
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LoginResponse"
+        "401":
+          description: Invalid credentials
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /auth/change-password:
+    post:
+      operationId: changePassword
+      tags: [auth]
+      summary: Change password (required on first login)
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChangePasswordRequest"
+      responses:
+        "200":
+          description: Password changed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+        "400":
+          description: Invalid secret key or request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /auth/me:
+    get:
+      operationId: getMe
+      tags: [auth]
+      summary: Get current user info
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Current user
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserInfo"
+
+  /teams:
+    get:
+      operationId: getTeams
+      tags: [teams]
+      summary: Get all teams (optionally filtered by judge)
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: judgeId
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: List of teams
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Team"
+
+  /teams/upload:
+    post:
+      operationId: uploadTeams
+      tags: [teams]
+      summary: Upload teams via CSV (admin only)
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UploadTeamsRequest"
+      responses:
+        "200":
+          description: Teams uploaded
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  /teams/assign:
+    post:
+      operationId: assignTeams
+      tags: [teams]
+      summary: Assign teams in a theme to a judge (admin only)
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AssignTeamsRequest"
+      responses:
+        "200":
+          description: Teams assigned
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  /evaluations:
+    get:
+      operationId: getEvaluations
+      tags: [evaluations]
+      summary: Get evaluations for the current judge
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: List of evaluations
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Evaluation"
+
+    post:
+      operationId: submitEvaluation
+      tags: [evaluations]
+      summary: Submit or update an evaluation
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SubmitEvaluationRequest"
+      responses:
+        "200":
+          description: Evaluation saved
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Evaluation"
+
+  /admin/leaderboard:
+    get:
+      operationId: getLeaderboard
+      tags: [admin]
+      summary: Get leaderboard with average scores (admin only)
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: Leaderboard data
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/LeaderboardEntry"
+
+  /admin/judges:
+    get:
+      operationId: getJudges
+      tags: [admin]
+      summary: Get all judges (admin only)
+      security:
+        - bearerAuth: []
+      responses:
+        "200":
+          description: List of judges
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/JudgeInfo"
+
 components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
   schemas:
     HealthStatus:
       type: object
@@ -34,3 +249,251 @@ components:
       required:
         - status
 
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+      required:
+        - error
+
+    SuccessResponse:
+      type: object
+      properties:
+        message:
+          type: string
+      required:
+        - message
+
+    LoginRequest:
+      type: object
+      properties:
+        username:
+          type: string
+        password:
+          type: string
+      required:
+        - username
+        - password
+
+    LoginResponse:
+      type: object
+      properties:
+        token:
+          type: string
+        user:
+          $ref: "#/components/schemas/UserInfo"
+        requiresPasswordChange:
+          type: boolean
+      required:
+        - token
+        - user
+        - requiresPasswordChange
+
+    UserInfo:
+      type: object
+      properties:
+        id:
+          type: integer
+        username:
+          type: string
+        name:
+          type: string
+        role:
+          type: string
+          enum: [admin, judge]
+        track:
+          type: string
+          nullable: true
+        isFirstLogin:
+          type: boolean
+      required:
+        - id
+        - username
+        - name
+        - role
+        - isFirstLogin
+
+    ChangePasswordRequest:
+      type: object
+      properties:
+        secretKey:
+          type: string
+        newPassword:
+          type: string
+      required:
+        - secretKey
+        - newPassword
+
+    Team:
+      type: object
+      properties:
+        id:
+          type: integer
+        teamId:
+          type: string
+        teamName:
+          type: string
+        theme:
+          type: string
+        assignedJudgeId:
+          type: integer
+          nullable: true
+      required:
+        - id
+        - teamId
+        - teamName
+        - theme
+
+    UploadTeamsRequest:
+      type: object
+      properties:
+        teams:
+          type: array
+          items:
+            type: object
+            properties:
+              teamId:
+                type: string
+              teamName:
+                type: string
+              theme:
+                type: string
+            required:
+              - teamId
+              - teamName
+              - theme
+      required:
+        - teams
+
+    AssignTeamsRequest:
+      type: object
+      properties:
+        theme:
+          type: string
+        judgeId:
+          type: integer
+      required:
+        - theme
+        - judgeId
+
+    SubmitEvaluationRequest:
+      type: object
+      properties:
+        teamId:
+          type: integer
+        r1:
+          type: number
+          minimum: 0
+          maximum: 40
+        r2:
+          type: number
+          minimum: 0
+          maximum: 10
+        r3:
+          type: number
+          minimum: 0
+          maximum: 10
+        r4:
+          type: number
+          minimum: 0
+          maximum: 10
+        r5:
+          type: number
+          minimum: 0
+          maximum: 10
+        r6:
+          type: number
+          minimum: 0
+          maximum: 20
+        remarks:
+          type: string
+      required:
+        - teamId
+        - r1
+        - r2
+        - r3
+        - r4
+        - r5
+        - r6
+
+    Evaluation:
+      type: object
+      properties:
+        id:
+          type: integer
+        teamId:
+          type: integer
+        judgeId:
+          type: integer
+        r1:
+          type: number
+        r2:
+          type: number
+        r3:
+          type: number
+        r4:
+          type: number
+        r5:
+          type: number
+        r6:
+          type: number
+        total:
+          type: number
+        remarks:
+          type: string
+          nullable: true
+        submittedAt:
+          type: string
+      required:
+        - id
+        - teamId
+        - judgeId
+        - r1
+        - r2
+        - r3
+        - r4
+        - r5
+        - r6
+        - total
+        - submittedAt
+
+    LeaderboardEntry:
+      type: object
+      properties:
+        teamId:
+          type: string
+        teamName:
+          type: string
+        theme:
+          type: string
+        averageScore:
+          type: number
+        evaluationCount:
+          type: integer
+      required:
+        - teamId
+        - teamName
+        - theme
+        - averageScore
+        - evaluationCount
+
+    JudgeInfo:
+      type: object
+      properties:
+        id:
+          type: integer
+        username:
+          type: string
+        name:
+          type: string
+        track:
+          type: string
+          nullable: true
+        isFirstLogin:
+          type: boolean
+      required:
+        - id
+        - username
+        - name
+        - isFirstLogin

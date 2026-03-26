@@ -1,0 +1,70 @@
+Role: Expert Full-Stack Developer.
+Objective: Build a lightweight, high-concurrency Evaluation Portal for 30+ devices for ProTech 2026 at SIT, Pune.
+
+1. Technical Stack
+Frontend: React (Vite), Tailwind CSS (Glassmorphism/SIT Branding).
+
+Backend: Node.js + Express.
+
+Database: MongoDB Atlas (Mongoose).
+
+Performance: Optimize for 30+ concurrent users on free-tier hosting (Render/Vercel). Use maxPoolSize: 10 for MongoDB.
+
+2. Authentication Logic (CRITICAL)
+Admin: protech_admin / Admin@ProTech2026!
+
+Judges: judge01 through judge24.
+
+Default Password: ProTech@2026 for all judges.
+
+First-Login Flow: On the first login, the system MUST require the Secret Key (provided below) to allow the judge to set their own private password. Once the password is changed, the isFirstLogin flag in the DB should be set to false.
+
+3. Hardcoded Judge Data (Seed List)
+Initialize the database with these specific names and keys:
+
+AISense (T1): judge01: Dr. Hema Karande (PT26-HEMA-1), judge02: Dr. Sagar Pande (PT26-SAGA-2), judge03: Dr. Sumanto Dutta (PT26-SUMA-3).
+
+ENSmart (T2): judge04: Dr. Aditya Jain (PT26-ADIT-4), judge05: Dr. Jayshree Pande (PT26-JAYS-5), judge06: Prof. Pawan Upadhye (PT26-PAWA-6).
+
+CSSDG (T3): judge07: Dr. Jitendra Raipurohit (PT26-JITE-7), judge08: Dr. Sudhanshu Gonge (PT26-SUDH-8), judge09: Dr. Nilima Zade (PT26-NILI-9).
+
+CSHealth (T4): judge10: Dr. Dipti Theng (PT26-DIPT-10), judge11: Dr. Saiprasad Potharaju (PT26-SAIP-11), judge12: Dr. Ranjeet Bidwe (PT26-RANJ-12), judge13: Prof. Usha Jogalekar (PT26-USHA-13), judge14: Prof. Amol Kamble (PT26-AMOL-14), judge15: Prof. Arijit Dutta (PT26-ARIJ-15).
+
+RA (T5): judge16: Dr. Javed Sayyad (PT26-JAVE-16), judge17: Dr. Ramesh B. T. (PT26-RAME-17), judge18: Dr. Mahesh Singh (PT26-MAHE-18), judge19: Dr. Santosh Bagewadi (PT26-SANT-19).
+
+MECV (T6): judge20: Dr. Sanjay Kulkarni (PT26-SANJ-20), judge21: Dr. Anirban Sur (PT26-ANIR-21), judge22: Dr. Vinayak Hiremath (PT26-VINA-22).
+
+Demo: judge23: Demo Judge 1 (DEMO-1), judge24: Demo Judge 2 (DEMO-2).
+
+4. Evaluation Rubric (100 Marks)
+Fields must be validated for max marks:
+
+R1: Prototype Model Completeness (40)
+
+R2: Technical Demo & Presentation (10)
+
+R3: Questions/Answers (10)
+
+R4: Use of Modern Tool & Technology (10)
+
+R5: Innovativeness & Creativity (10)
+
+R6: Theme Relevance (20)
+
+5. Essential Features
+CSV Upload: Admin uploads teamID, teamName, theme.
+
+Assignment: Admin can select a theme and bulk-assign all teams in that theme to specific judges.
+
+Local Cache: The judge form must save to localStorage every 10 seconds to prevent data loss during network spikes.
+
+Leaderboard: Real-time view for Admin showing TeamID, Theme, Average Score.
+
+6. Deliverables
+server.js: Express setup with JWT and Mongoose.
+
+seed.js: Script to populate the 24 judges and Admin.
+
+JudgePortal.jsx: Responsive scoring UI with R1-R6 inputs.
+
+AdminDashboard.jsx: CSV upload and assignment interface.
