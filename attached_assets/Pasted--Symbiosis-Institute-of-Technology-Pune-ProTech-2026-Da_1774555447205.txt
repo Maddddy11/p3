@@ -1,0 +1,134 @@
+"Symbiosis Institute of Technology, Pune
+ProTech - 2026
+Date: 28 March, 2026 (Saturday)"											
+"Venue: Department of CSE
+4th Floor"											
+Sr. No	Project ID	Project Title	Team Members	Name of the institute	Remarks	Venue -         Wing  & Floor					
+1	CSSDG001	Anonyx	"Sarvami Agarwal
+Madiha Kazi
+Shravani Malvade"	Cusrow Wadia Institute of technology	PAID	Computer Center 1, E-Wing & 4thFloor					
+2	CSSDG002	Suraksha : Digital Safety for Personal media	"Apurva Sanpurkar 
+Vaishnavi Phalke 
+"	Vishwakarma Institute of Technology 	PAID, E2602100TMOTMH	Computer Center 1, E-Wing & 4thFloor					
+3	CSSDG003	Apka Rakshak	"Rajveer Vikram Khanvilkar
+Swarali Rupesh Adhau
+NA
+NA"	PCCOE'r	PAID, E2602120TQE7O8	Computer Center 1, E-Wing & 4thFloor					
+4	CSSDG004	Agriculture Equipment Rental System 	"Atharv Ashok Burange
+Om Ramesh Parthe 
+Yash Nagnath Deshmukh
+ NA"	Jaywantrao Sawant Polytechnic Hadapsar Pune 	PAID, E2602180U1SKS7	Computer Center 1, E-Wing & 4thFloor					
+5	CSSDG005	Cyber security game 	"Arohi Pakhare
+Akshata Dande
+Subodh Chaurasia
+N/A
+
+"	JSPM, jaywantrao sawant polytechnic, Hadapsar	Correct Proof Required	Computer Center 1, E-Wing & 4thFloor					
+6	CSSDG006	VoteChain – Blockchain-Based Secure Voting System	"Smit Pingale
+Vedanshi Gosalia
+Divya karotra
+Riya Gajra"	Vivekanand Education Society's Polytechnic	PAID, E2602210U68LQK	Computer Center 1, E-Wing & 4thFloor					
+7	CSSDG007	BLOCKCHAIN-BASED SUPPLY CHAIN TRANSPARENCY FOR AGRICULTURAL PRODUCE	"Sanika Mande
+Hiten Khialani
+Shravani Parab
+NA"	V.E.S.Polytechnic	PAID, E2602210U6J2U5	Computer Center 1, E-Wing & 4thFloor					
+8	CSSDG008	LocateNow: AI-Enabled Public Safety System for Reporting and Detecting Missing Persons	"Anurag pandey
+Harshad Naik 
+Om patil
+Aniket Maval
+"	K.K wagh polytechnic Nashik 	PAID, E2602220U7QE1C	Computer Center 1, E-Wing & 4thFloor					
+9	CSSDG009	Digital FIR System	"Pallavi Paikrao
+Pranjal Sawant
+Sakshi Kalwale
+NA"	Jaywantrao Sawant Polytechnic	PAID, E2602230U9F56U	Computer Center 1, E-Wing & 4thFloor					
+10	CSSDG010	Real time code editor 	"Pranali Keshav Bhagwat
+Shruti Chandrakant Barkade
+Pratiksha Vasant More
+NA"	Jayawantrao Sawant Polytechnic Hadapsar 	Correct Proof Required	Computer Center 1, E-Wing & 4thFloor					
+11	CSSDG011	Cybersecurity simulation game 	"Dhanashree Lingraj Purant
+Dnyaneshwari Bhausaheb Dhokane
+Vidya Vilas Kalane
+NA"	Jaywantrao Sawant Polytechnic 	PAID, E2602230UA6A5R	Computer Center 1, E-Wing & 4thFloor					
+12	CSSDG012	Freelancer Website for Artists 	"Vedika Vilas Wagh
+Aaryan Bagade
+Sarthak Sawant
+Gaurav Ailsinghani
+"	Vivekanand Education Society’s Polytechnic 	PAID, E2602240UBRH2C	Computer Center 1, E-Wing & 4thFloor					
+13	CSSDG013	Study point A hybrid AI-Based smart tutor 	"Samruddhi Sachin Gurav
+Suchitra Kiran Yamale
+Sanika Ankush Chavan
+Mansi Madhukar Kamble"	Jspm polytechnic 	Correct Proof Required	Computer Center 1, E-Wing & 4thFloor					
+14	CSSDG014	Padloc:Secure Personal Vault	"
+Diksha Sakharam Waghmare
+Srushti Sanjay Jadhav
+Namrata Hattargeka
+NA"	Jayawantrao Sawant Polytechnic, Hadapsar	PAID, E2602250UE96MJ	Computer Center 1, E-Wing & 4thFloor					
+15	CSSDG015	Secure Hash-based Immutable Evidence Locker and Database.	"Ammar Saifi Rangwala
+Vishvambar Ramesh Udavant
+Ish Praful Chaniyara
+Ziyad Amirudeen Sayed
+"	Mit Art Design and Technology University Pune.	PAID, E2603020UOE1L8	Computer Center 1, E-Wing & 4thFloor					
+16	CSSDG016	EduVeda: An Offline Multilingual AI-Powered Education System	"Adesh Jaysing Diwate
+Saurabh Ulhas Bhaskar
+Ganesh Chandrakant Kasture
+Ayan Munir Mujawar"	Dr. D Y Patil School of Science and Technology	PAID, E2603060UVLRZ0	Computer Center 2, E-Wing & 4thFloor					
+17	CSSDG017	FixServe-OnDemand Electronic Repair Management System 	"Atharv Rajendra Sawant
+Pranav Digambar Kumbhar
+Nachiket Sanjay Narwelkar
+Onkar Shahaji Mandale
+"	Pimpri-Chinchwad polytechnic 	PAID, E2603090V2MY3E	Computer Center 2, E-Wing & 4thFloor					
+18	CSSDG018	Smart attainment CO PO mapping and analysis system	"Somoshi Aditya Jalindar
+Thikekar Manas Santosh
+Bhagat Bhavesh Mangesh
+Date Sarthak Tushar"	Jaihind Polytechnic, Kuran 	PAID, E2603100V4GKBI	Computer Center 2, E-Wing & 4thFloor					
+19	CSSDG019	Solar Laboratory Setup for Academic and Research Applications	"Salamathusain Sakhavathusain Momin
+Omkar Suhas Chodankar
+Vishal Balasaheb Bandgar
+Tushar Jadhav
+"	Dr. D. Y. Patil Pratishthan's College of Engineering Salokhenagar Kolhapur 	PAID, E2603100V4GK52	Computer Center 2, E-Wing & 4thFloor					
+20	CSSDG020	Income Expense and Tracker system	"Shreyash Kakade
+Vaibhav Kusalkar
+Samarth Nimbalkar
+NA"	Jspm polytechnic hadapsar	PAID	Computer Center 2, E-Wing & 4thFloor					
+21	CSSDG021	Skill Swap: A Community Platform	"Sayed Mohammed Mujieb
+Manish Dewani
+Saniya Dabhekar
+NA
+"	swami vivekanand education society, polytechnic	PAID, E2603110V6K8SY	Computer Center 2, E-Wing & 4thFloor					
+22	CSSDG022	Dual Battery Switching and Iot-Based Smart Solar-Powered School Bus	"Mahesh Vishwanath Parit
+Ved Anil Desai
+Aniket Tanaji Konduskar
+Trupti Shekhar Chavan"	Dr D Y Patil Pratishthan's college of engineering Salokhenagar Kolhapur 	PAID, E2603120V80G2E	Computer Center 2, E-Wing & 4thFloor					
+23	CSSDG023	Book My Parcel	"Vivek Gokul Jangam
+Omkar Ganesh Jagtap
+Siddhesh Lalit Jadhav
+Nainesh Shashikant Indait"	Government Polytechnic Pune	PAID, E2603120V9AEMT	Computer Center 2, E-Wing & 4thFloor					
+24	CSSDG024	DocKeys: Unified Platform For Verifying Docs  And Government Scheme Advisory	"Snehal Santosh Bhusare
+Sayli Suresh Gavhad
+Roopam Satish Aswar
+Prajwal Raju Dhoke"	JSPM’s Rajarshi Shahu College of engineering and polytechnic 	PAID, E2603120V7NUCB	Computer Center 2, E-Wing & 4thFloor					
+25	CSSDG025	Smart cab system using barcode scan 	"Mrunali kumavat
+Vaishali bhagat
+Saloni chorghe
+Asmita Kamble"	Navashyadri group of institute 	PAID, E2603150VE624E	Computer Center 2, E-Wing & 4thFloor					
+26	CSSDG026	GovGuru - Your Smart Guide to Government Services 	"Anamika Sahu
+Namya Prasad
+Alina Hunchalkar
+Kunshi Kumaraswamy
+
+"	Dr. Vishwanath Karad MIT World Peace University	PAID, E2603150VE7KHX	Computer Center 2, E-Wing & 4thFloor					
+27	CSSDG027	StockSense AI-Powered Prediction with Real-Time News Intelligence	"Aashish Bagmar
+Simrah Awati
+Aarya Jadhav
+Eshwari Bhandkar
+"	Anantrao Pawar College of Engineering and Research  		Computer Center 2, E-Wing & 4thFloor					
+28	CSSDG028	Agriculture Trimmer 	"Vedant Ruturaj Balkawade
+Sonaksh swapnil pawar
+Maitrey pratap sawant
+Shreeram ajit bhosale"	Pimpri Chinchwad polytechnic 		Computer Center 2, E-Wing & 4thFloor					
+29	CSSDG029	Prisoner Tracking System 	"Aniruddha raut
+Vedant phalke
+Sharavani toge
+Reva bachuwar"	Sou. Venutai chavan polytechnic 		Computer Center 2, E-Wing & 4thFloor					
+3/24/2026 16:25:52	sarthaktarlekar065@gmail.com	Engineering	Mechanical Engineering  / Aligned Branches	Eco-Friendly and Reliable Multi-Fuel Biomass Pellets: A Sustainable Alternative to Fossil Fuels	CSSDG030	Secure, Reliable & Responsible Technology for SDGs	from college	This project creates high-efficiency biomass pellets from agricultural waste. By optimizing composition and density, it offers a carbon-neutral alternative to coal. It supports SDG 7 by providing affordable, sustainable energy while reducing waste and greenhouse gas emissions.	PAID	E2603240VUHP8U	https://drive.google.com/open?id=1y95DEd_DLERo3ZjL8kGCkk8FTF7PPlVh
+3/24/2026 21:44:25	yashsonwaneharish@gmail.com	Diploma	Electronics / E&TC/ Electrical / Instrumentation / Aligned Branches	Smart door lock system using otp and password	CSSDG031	Secure, Reliable & Responsible Technology for SDGs	friends	Smart Door Lock using OTP and Password is a security system that controls door access through dual authentication. Users enter a preset password and receive a one-time password (OTP) on their mobile device. The system verifies both inputs using a microcontroller, ensuring enhanced security and preventing unauthorized entry.	PAID	E2603240VV1HBQ	https://drive.google.com/open?id=1wDaNNeCv2qTyf5UXitGqIwMq5TZruR4T

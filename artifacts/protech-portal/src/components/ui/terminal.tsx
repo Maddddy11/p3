@@ -1,24 +1,25 @@
 import * as React from "react";
 import { cn } from "@/lib/utils";
 
-export const TButton = React.forwardRef<HTMLButtonElement, React.ButtonHTMLAttributes<HTMLButtonElement> & { variant?: 'primary' | 'destructive' | 'outline' }>(({ className, variant = 'outline', ...props }, ref) => {
+export const TButton = React.forwardRef<HTMLButtonElement, React.ButtonHTMLAttributes<HTMLButtonElement> & { variant?: 'primary' | 'destructive' | 'outline' | 'ghost' }>(({ className, variant = 'outline', children, ...props }, ref) => {
   const variants = {
-    primary: "bg-primary text-primary-foreground border-primary hover:bg-transparent hover:text-primary",
-    destructive: "bg-destructive text-destructive-foreground border-destructive hover:bg-transparent hover:text-destructive",
-    outline: "bg-transparent text-foreground border-border hover:border-primary hover:text-primary",
+    primary: "bg-primary text-white border-primary hover:bg-[#0043ce] active:bg-[#002d9c]",
+    destructive: "bg-[#da1e28] text-white border-[#da1e28] hover:bg-[#b81922]",
+    outline: "bg-white text-primary border-primary hover:bg-[#edf5ff] active:bg-[#d0e2ff]",
+    ghost: "bg-transparent text-[#525252] border-[#e0e0e0] hover:bg-[#f4f4f4]",
   };
 
   return (
     <button
       ref={ref}
       className={cn(
-        "border-2 px-4 py-2 font-bold tracking-widest uppercase transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed",
+        "border px-4 py-2.5 font-semibold text-sm tracking-wide transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed",
         variants[variant],
         className
       )}
       {...props}
     >
-      [ {props.children} ]
+      {children}
     </button>
   );
 });
@@ -29,7 +30,7 @@ export const TInput = React.forwardRef<HTMLInputElement, React.InputHTMLAttribut
     <input
       ref={ref}
       className={cn(
-        "w-full bg-input border-2 border-border px-3 py-2 text-foreground font-mono placeholder:text-muted-foreground focus:outline-none focus:border-primary focus:shadow-[0_0_10px_rgba(0,255,100,0.2)] transition-all",
+        "w-full bg-[#f4f4f4] border-0 border-b-2 border-[#8d8d8d] px-4 py-3 text-[#161616] placeholder:text-[#a8a8a8] focus:outline-none focus:border-primary focus:bg-white transition-all text-base",
         className
       )}
       {...props}
@@ -42,7 +43,7 @@ export const TLabel = React.forwardRef<HTMLLabelElement, React.LabelHTMLAttribut
   return (
     <label
       ref={ref}
-      className={cn("block text-xs font-bold text-muted-foreground uppercase tracking-widest mb-1", className)}
+      className={cn("block text-xs font-semibold text-[#525252] uppercase tracking-wider mb-1", className)}
       {...props}
     />
   );
@@ -54,7 +55,7 @@ export const TTextarea = React.forwardRef<HTMLTextAreaElement, React.TextareaHTM
     <textarea
       ref={ref}
       className={cn(
-        "w-full bg-input border-2 border-border px-3 py-2 text-foreground font-mono placeholder:text-muted-foreground focus:outline-none focus:border-primary focus:shadow-[0_0_10px_rgba(0,255,100,0.2)] transition-all resize-y min-h-[100px]",
+        "w-full bg-[#f4f4f4] border-0 border-b-2 border-[#8d8d8d] px-4 py-3 text-[#161616] placeholder:text-[#a8a8a8] focus:outline-none focus:border-primary focus:bg-white transition-all resize-none min-h-[80px] text-base",
         className
       )}
       {...props}
@@ -64,7 +65,7 @@ export const TTextarea = React.forwardRef<HTMLTextAreaElement, React.TextareaHTM
 TTextarea.displayName = "TTextarea";
 
 export const TTable = ({ children, className }: { children: React.ReactNode, className?: string }) => (
-  <div className={cn("w-full overflow-x-auto border-2 border-border", className)}>
+  <div className={cn("w-full overflow-x-auto border border-[#e0e0e0]", className)}>
     <table className="w-full text-left border-collapse text-sm">
       {children}
     </table>
@@ -72,13 +73,13 @@ export const TTable = ({ children, className }: { children: React.ReactNode, cla
 );
 
 export const TTh = ({ children, className }: { children: React.ReactNode, className?: string }) => (
-  <th className={cn("border-b-2 border-border p-3 font-bold uppercase tracking-wider text-muted-foreground bg-muted/50", className)}>
+  <th className={cn("border-b border-[#e0e0e0] p-3 font-semibold uppercase tracking-wider text-[#525252] bg-[#f4f4f4] text-xs", className)}>
     {children}
   </th>
 );
 
 export const TTd = ({ children, className }: { children: React.ReactNode, className?: string }) => (
-  <td className={cn("border-b border-border/50 p-3", className)}>
+  <td className={cn("border-b border-[#e0e0e0] p-3 text-[#161616]", className)}>
     {children}
   </td>
 );

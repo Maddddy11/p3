@@ -1,0 +1,185 @@
+"Symbiosis Institute of Technology, Pune
+ProTech - 2026
+Date: 28 March, 2026 (Saturday)"						
+"Venue: Department of CSE
+4th Floor"						
+Sr. No	Project ID	Project Title	Team	Name of the institute	Remarks	Venue -         Wing  & Floor
+1	CSHealth001	MediHelp	"Heerkumar Patel
+Kush Patel
+Manav Barot
+Pavitra Kharva"	Parul Polytechnic Institute 	PAID, E2602120TPV96A	CL-9, B wing &4th Floor
+2	CSHealth002	StayPass: -Hostel entry-exit System	"Guru Sachin Bhamare
+Yashraj Rajendra Chavan
+Himanshu Vilas Patil
+Tanishka Vinod Gangurde
+"	Government Polytechnic Nashik	Correct Proof Required, UPI Screenshot	CL-9, B wing &4th Floor
+3	CSHealth003	ML-Based Assistive Tool for Retina Pigmentosa	Eesha Nema	MIT WPU	PAID, E2602170TZ25TF	CL-9, B wing &4th Floor
+4	CSHealth004	AI Based Driving Assistant for Neurodivergent Individuals	"Saniya Gupte
+Amruta Kadam
+Pradnya Bagde
+Mohit More
+"	Pune Vidyarthi Griha's College of College Of Engineering, Technology And Management	PAID, E2602170TZQF9F	CL-9, B wing &4th Floor
+5	CSHealth005	Agro Crops Organic Farming	"Kunal More
+Shrushti Bhise
+Saee Tamhane
+Tanvi Lole"	Jayawantrao's Sawant Polytechnic,Hadapsar,Pune	PAID, E2602180U0SC7E	CL-9, B wing &4th Floor
+6	CSHealth006	Block-chain based medical records	"Shrawani Bamble,
+Tanvi Tangade
+Pranita Dixit
+NA"	Jayawantrao Sawant Polytechnic	PAID, E2602180U15DPH	CL-9, B wing &4th Floor
+7	CSHealth007	Shrimati Setu	"Ansh Thakare
+Anushka Manoj Wani
+Darshan Nayak
+NA
+"	DR VISHWANATH KARAD MIT WORLD PEACE UNIVERSITY	Correct Proof Required, UPI Screenshot	CL-9, B wing &4th Floor
+8	CSHealth008	ESP32-Based Real-Time Rider Monitoring and Safety Helmet	"Aayush Sachin Gaikwad
+Suraj Gopichand Sudit
+Aditya Raju kamble
+Rohan Dinkar Suryawanshi"	Jayawantrao sawant polytechnic 	Correct Proof Required, UPI Screenshot	CL-9, B wing &4th Floor
+9	CSHealth009	Augment reality 	"Ayush pandurang alekar
+Ajay ashok bargaje
+"	Jaywantrao sawant polytechnic, Hadapsar 	PAID, E2602230U9X75D	CL-9, B wing &4th Floor
+10	CSHealth010	Agro grain handling automation system 	"Kolhe Sakshi khandu
+Shirsath Ashwini Sanjay
+Kurkute tushar sunil
+"	Samarth college of engineering and management, belhe 	PAID, E2602240UBE2TP	CL-10, B wing &4th Floor
+11	CSHealth011	Multi Service Application 	"Shubhra Ausarmal
+Vedant Gate
+Tanmay Bansode
+Niharika Rothe"	Vivekanand Education Society's Polytechnic 	PAID, E2602240UBRK0E	CL-10, B wing &4th Floor
+12	CSHealth012	TRUDrive	"Raj Soni
+Shashi Tiwari
+Jatin Jadhav
+NA
+"	Parul polytechnic institute	Correct Proof Required, UPI Screenshot	CL-10, B wing &4th Floor
+13	CSHealth013	Smart Blind Stick 	"Rounak Verma
+Aniket Jadhav
+Nikhil Jagtap 
+Shivraj Bandekar
+"	Jayawantrao Sawant Polytechnic 	Correct Proof Required, UPI Screenshot	CL-10, B wing &4th Floor
+14	CSHealth014	WorkForce 	"Sagar Sen
+Bhagyashri Patil
+Pravega Vyalij
+Sayli Marathe"	MVPS KBT College of Engineering	Correct Proof Required, WRONG Easubuz ID_E2602270UHX728	CL-10, B wing &4th Floor
+15	CSHealth015	AuraNav – 360° Wearable Guidance System for the Visually Impaired	"Janavi Ranjit Arbole
+Mahi Vishal Marwah
+Swara Sachin Shirke
+Ginni Naresh Nankani"	PCET's Pimpri Chinchwad Polytechnic	PAID, E2602280UK15PG	CL-10, B wing &4th Floor
+16	CSHealth016	Sense Fit: A Low-Cost Embedded AI Wearable for Real-Time Worker Safety and Fall Detection	"Janapareddi Pranay Kumar
+Siddhant Patil
+Soham Jaysen Daware
+NA"	Dr. Vishwanath Karad MIT World Peace University Pune, India	PAID, E2603010ULO1ML	CL-10, B wing &4th Floor
+17	CSHealth017	Dual Refrigeration System Using Peltier Plate 	"Prathamesh Kulkarni
+Omkar Gadekar
+Pratiksha Mane
+NA
+"	JSPM'S Bhivarabai Sawant Institute of Technology and Research Wagholi, Pune	Correct Proof Required, WRONG Easubuz ID_E2603040USUYWB	CL-10, B wing &4th Floor
+18	CSHealth018	CAMPABOOK-IOT KIT FOR SAFETY AND BOOKING OF VEHICLE	"Suhas Suryawanshi
+Chaitanya Thakur
+Smit shinde
+Om burse"	Snjb's Late. Sau. Kantabai bhavarlalji jain college of engineering,Chandwad	PAID, E2603050UUNZHH	CL-10, B wing &4th Floor
+19	CSHealth019	EOG-Controlled Smart Wheelchair with Health Monitoring and Emergency Alert System	"Yashashree Prakash Shinde
+Anuradha Bhagwat
+Poonam Mohape
+Kashish Tonde
+"	Sou. Venutai Chavhan Polytechnic, pune	PAID, UPI Screenshot	CL-10, B wing &4th Floor
+20	CSHealth020	AI-Based Fingerprint Recognition For Blood Group & Emergency Healthcare Support 	"Aarti Raut
+Pranjal Shinde
+Sakshi Pawar
+NA"	JSPM Bhivrabai Sawant Institute of technology and Research Wagholi pune 	PAID, E2603070UZBZF7	CL-6, B wing &4th Floor
+21	CSHealth021	Development of a Digital Mental Health and Psychological Support System	"Vedang Pujari
+Saloni Jha
+Sana Patade
+Shivank Wadke
+"	Pimpri Chinchwad University	PAID, Screen shop UPI	CL-6, B wing &4th Floor
+22	CSHealth022	Drowsiness alert glasses 	"Vishal kendre
+Sarthak khandagale
+Vishal panchal
+Karan garad"	JSPM polytechnic Hadapsar 	PAID, Screen shop UPI	CL-6, B wing &4th Floor
+23	CSHealth023	FoodBridge 	"Sakshi Nitin Bhagwat
+Vaishnav Baban Ingale
+Sanika Somnath Sutar "	Jaywantrao Sawant Polytechnic	PAID, E263100V4M1TY	CL-6, B wing &4th Floor
+24	CSHealth024	Hybrid diagnostic multimodel embedding 	"Suraj Mana Mujumdar
+Patel dhaval Suresh
+More Atmaja Dattatray
+Hadawale Shreya Sambhaji"	Samarth polytechnic, belhe	PAID, E2603100V5BI6F	CL-6, B wing &4th Floor
+25	CSHealth025	CyberShield	"Vedant Puranik
+Aditya Anandrao Desai
+Vedant Vijay Parbat
+Shravan Sutar"	Institute of civil and rural engineering, Gargoti	PAID, UPI Screen shot	CL-6, B wing &4th Floor
+26	CSHealth026	Code Ignite	"Yash Chandnani
+Tanmay Patil
+Maithili Pawar"	Cusrow Wadia Institute of Technology	PAID, E2603100V5L6I1	CL-6, B wing &4th Floor
+27	CSHealth027	Anti-Stamped Detection & Prevention using AI	"Tanuja Shankar Chatur
+Eshika Tushar Divate
+Payal Ganesh Doke
+Tanmayi Ganesh Belhekar"	Jaihind Polytechnic 	PAID, E2603110V6MX9V	CL-6, B wing &4th Floor
+28	CSHealth028	Swasthyapad- smart dispenser 	"Vallabh Rayewar 
+Siddhi Darekar 
+Tanishka Jathar"	Jayawantrao Sawant polytechnic Handewadi Road Hadapsar-28 	PAID, UPI Screen shot	CL-6, B wing &4th Floor
+29	CSHealth029	FitVision	"Sairaj Dhuri
+Ashutosh Swamy"	MIT-WPU	PAID, E2603110V7CO9Q	CL-6, B wing &4th Floor
+30	CSHealth030	Bio-Sentry: An IoT-Enabled Dielectric Sensing Sleeve for Secure Medical Waste Segregation 	"Gauri Hodlurkar
+Arya Joshi
+Suyash Jadhav"	VIT Pune 	PAID, E263110V7JSXY Reciept screenshot	CL-7, B wing &4th Floor
+31	CSHealth031	Self-Grooming AI assistant 	"Gargi Indulkar
+Palak poptani
+vijayta Selwani
+Ritika Jadhav
+"	Swami Vivekanand Polytechnic	PAID, E2603130V9USPB	CL-7, B wing &4th Floor
+32	CSHealth032	Automated Sign Language Rendering System 	"Janhavi Kolamkar
+Tanishka Dakare
+"	Pune Institute of Computer Technology	PAID, E2603140VCDU9P	CL-7, B wing &4th Floor
+33	CSHealth033	Guestra	"Varad Bharat Yadav
+Ananya Rajendra Deore
+Jayesh Yashwant Patil
+Pranjal Laxmikant Sonar"	JSPM'S RSCOE POLY TATHAWDE 	PAID, E2603140VCDU9P	CL-7, B wing &4th Floor
+34	CSHealth034	Disaster Response Underwater ROV with Rapid Deployment System 	"Tanvi Hanumant Mahamuni
+Yogita Mahesh Bodake
+Shraddha Hanumant Chandanshiv
+"	Rajgad Technical Campus	PAID, E2603140VCS8K8	CL-7, B wing &4th Floor
+35	CSHealth035	Fresh Local	"Soham Dipak Jori
+Vedant Vishal Yemul
+Viraj Ravindra Pawar
+Shrishant Dhananjay Dhumal"	Sou. Venutai chavan Polytechnic 	PAID, UPI Screen shot	CL-7, B wing &4th Floor
+36	CSHealth036	BlockEstate	"Aadi Harale
+Bhoomi Gulabani
+Prathamesh Bharsakle
+Ameya Kawade
+"	Vishwakarma Institute of Technology	PAID, UPI Screen shot	CL-7, B wing &4th Floor
+37	CSHealth037	Multi-Model Smart Wheelchair 	"Sarthak Nilesh Kakad
+Hrishikesh Gade
+Shivtej Naik Nimbalkar
+Samarth Kharat
+"	MIT-WPU	PAID, E2603150VDO2N3	CL-7, B wing &4th Floor
+38	CSHealth038	A Holistic Female Health And Period Tracker 	"Siddhi Suryakant Shigwan
+Charulata Manohar Talele
+Prajakta Vilasrao Wankhade"	Marathwada Mitra Mandal's Polytechnic 	PAID, UPI Screen shot	CL-7, B wing &4th Floor
+39	CSHealth039	Bomb Detecting and Defusing Multifunctional Smart Shoes 	"Sanket Sharad Patil
+Swaraj Uddhav Andhare"	Bharati Vidyapeeths college of engineering Lavale, Pune 	PAID, E2603180VKC47W	CL-7, B wing &4th Floor
+40	CSHealth040	Pancreatic Cancer Detection system	"Omkar Kadam
+Rohit Arwat
+Atharav Aher
+Shubham Nagare"	Pimpri Chinchwad College of Engineering and Research Ravet	PAID, E2603200VN3WIN	CL-7, B wing &4th Floor
+41	CSHealth041	Ai powered mental health monitoring system 	"Sandesh Ghodke
+Sayalii Bhujbal
+Sanket Ghonge
+Akshada Vyavahare"	Jspm	PAID, UPI Screen shot	CL-7, B wing &4th Floor
+42	CSHealth042	TalkGenius: AI That Turns Potential into Presence	"Swaraj Sanjay Mohite
+Sarthak Balu Nalawade
+Siddhi Yuvraj More
+Nikita Bandu Nale"	Government Polytechnic Pune 	PAID, UPI Screen shot	CL-7, B wing &4th Floor
+43	CSHealth043	DairyGuard: AI-Based Food Quality Monitoring and Spoilage Detection System for Dairy Products	"Aditya Gangurde
+Sharayu Waratkar
+Sarvesh Dinesh Bobade
+"	Pimpri Chinchwad College Of Engineering	PAID, E2603220VQ785V	CL-7, B wing &4th Floor
+44	CSHealth044	VCOLLAB	"Laveen Chordia
+Aryan Jadhav"	Vishwakarma University 	PAID, E2603230VRJC6C	CL-7, B wing &4th Floor
+46	CSHealth045	Smart glove: real-time sign language translator 	Shravani Shekhar Gogawale                              Prajakta ajit mane                                                                                             Kalpashree nilesh pawar                                       Tanishka rajkant pawar	Navsahadri Education Society's group of institutions , Nasarapur pune	PAID, UPI Screen shot	
+47	CSHealth046	Medicine Remainder with Notify 	Neha Rajaram Samane                                                         Samiksha Limbaraj Sankpal                                        Vijay Dipak Waghmare                                                           Parvati Baburao Pethsangve	Government Polytechnic Solapur 	PAID, UPI Screen shot	
+48	CSHealth047	Quiet2loud 	Mahee mehta	Parul polytechnic institute 	UNPAID	CL-9, B wing &4th Floor
+47						
+48						
+49						
+50						
+51						

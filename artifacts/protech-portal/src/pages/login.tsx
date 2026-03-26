@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useLocation } from "wouter";
 import { useAuth } from "@/lib/auth-context";
 import { useLogin } from "@workspace/api-client-react";
-import { TerminalSquare, AlertTriangle } from "lucide-react";
+import { AlertTriangle } from "lucide-react";
 import { TButton, TInput, TLabel } from "@/components/ui/terminal";
 
 export default function Login() {
@@ -32,56 +32,69 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-[80vh] flex items-center justify-center">
-      <div className="w-full max-w-md terminal-panel">
-        <div className="flex flex-col items-center justify-center mb-8 pt-4">
-          <TerminalSquare className="w-12 h-12 text-primary mb-4" />
-          <h2 className="text-2xl font-bold text-center tracking-widest text-primary">AUTHENTICATION<span className="animate-blink">_</span></h2>
-          <p className="text-xs text-muted-foreground mt-2 uppercase tracking-widest">Enter credentials to proceed</p>
+    <div className="min-h-screen flex items-center justify-center bg-white px-4">
+      <div className="w-full max-w-sm">
+        {/* Header */}
+        <div className="mb-8 text-center">
+          <div className="inline-flex items-center justify-center w-14 h-14 bg-[#0f62fe] mb-5">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="white">
+              <path d="M16 2L2 9v14l14 7 14-7V9L16 2zm0 3.5l10 5v11l-10 5-10-5V10.5l10-5z"/>
+            </svg>
+          </div>
+          <h1 className="text-2xl font-bold text-[#161616] font-mono">ProTech 2026</h1>
+          <p className="text-sm text-[#525252] mt-1">Evaluation Portal — SIT Pune</p>
         </div>
 
+        {/* Error */}
         {loginMutation.isError && (
-          <div className="mb-6 p-3 border-2 border-destructive bg-destructive/10 text-destructive text-sm font-bold flex items-center gap-3">
-            <AlertTriangle className="w-5 h-5 shrink-0" />
-            <span>ACCESS DENIED: {(loginMutation.error as any)?.error || "Invalid credentials"}</span>
+          <div className="mb-5 p-4 bg-[#fff1f1] border-l-4 border-[#da1e28] flex items-start gap-3">
+            <AlertTriangle className="w-5 h-5 text-[#da1e28] shrink-0 mt-0.5" />
+            <p className="text-sm text-[#da1e28] font-medium">
+              {(loginMutation.error as any)?.error || "Invalid credentials. Please try again."}
+            </p>
           </div>
         )}
 
-        <form onSubmit={handleSubmit} className="space-y-6">
-          <div>
-            <TLabel htmlFor="username">Username</TLabel>
-            <TInput 
-              id="username"
-              type="text" 
-              value={username}
-              onChange={(e) => setUsername(e.target.value)}
-              placeholder="root_user"
-              autoComplete="username"
-              autoFocus
-            />
-          </div>
-          <div>
-            <TLabel htmlFor="password">Passkey</TLabel>
-            <TInput 
-              id="password"
-              type="password" 
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              placeholder="••••••••"
-              autoComplete="current-password"
-            />
-          </div>
-          <div className="pt-4">
-            <TButton 
-              type="submit" 
-              variant="primary" 
-              className="w-full"
+        {/* Form */}
+        <div className="bg-white border border-[#e0e0e0] p-6 shadow-sm">
+          <form onSubmit={handleSubmit} className="space-y-5">
+            <div>
+              <TLabel htmlFor="username">Username</TLabel>
+              <TInput
+                id="username"
+                type="text"
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
+                placeholder="e.g. judge01"
+                autoComplete="username"
+                autoFocus
+              />
+            </div>
+            <div>
+              <TLabel htmlFor="password">Password</TLabel>
+              <TInput
+                id="password"
+                type="password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                placeholder="Enter password"
+                autoComplete="current-password"
+              />
+            </div>
+            <TButton
+              type="submit"
+              variant="primary"
+              className="w-full mt-2 py-3 text-base"
               disabled={loginMutation.isPending}
             >
-              {loginMutation.isPending ? "VERIFYING..." : "INITIALIZE LOGIN"}
+              {loginMutation.isPending ? "Signing in..." : "Sign In"}
             </TButton>
-          </div>
-        </form>
+          </form>
+        </div>
+
+        <p className="text-center text-xs text-[#a8a8a8] mt-6">
+          Symbiosis Institute of Technology · Pune · 2026
+        </p>
       </div>
     </div>
   );
